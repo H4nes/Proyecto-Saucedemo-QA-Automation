@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+
+    <!-- Información del proyecto -->
+    <groupId>org.example</groupId>
+    <artifactId>ProyectoSauceDemo</artifactId>
+    <version>1.0-SNAPSHOT</version>
+
+    <!-- Propiedades del proyecto -->
+    <properties>
+        <maven.compiler.source>26</maven.compiler.source> <!-- Versión de Java para compilar el código fuente -->
+        <maven.compiler.target>26</maven.compiler.target> <!-- Versión de Java para el bytecode generado -->
+        <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding> <!-- Codificación de caracteres para el proyecto -->
+    </properties>
+
+    <!-- Dependencias del proyecto -->
+    <dependencies>
+        <!-- Selenium: El motor que mueve el navegador -->
+        <dependency>
+            <groupId>org.seleniumhq.selenium</groupId>
+            <artifactId>selenium-java</artifactId>
+            <version>4.18.1</version>
+        </dependency>
+
+        <!--Reporte -->
+        <dependency>
+            <groupId>io.qameta.allure</groupId>
+            <artifactId>allure-testng</artifactId>
+            <version>2.25.0</version>
+            <scope>test</scope>
+        </dependency>
+
+        <!-- WebDriverManager: Para que no tengas que descargar el chromedriver.exe manualmente -->
+        <dependency>
+            <groupId>io.github.bonigarcia</groupId>
+            <artifactId>webdrivermanager</artifactId>
+            <version>5.7.0</version>
+        </dependency>
+
+        <!-- TestNG: Para organizar tus pruebas y usar @Test, @BeforeMethod, etc. -->
+        <dependency>
+            <groupId>org.testng</groupId>
+            <artifactId>testng</artifactId>
+            <version>7.9.0</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+
+    <!-- Configuración de construcción -->
+    <build>
+        <plugins>
+            <!-- Plugin de Allure para generar reportes -->
+            <plugin>
+                <groupId>io.qameta.allure</groupId>
+                <artifactId>allure-maven</artifactId>
+                <version>2.12.0</version>
+                <configuration>
+                    <resultsDirectory>${project.basedir}/allure-results</resultsDirectory> <!-- Directorio donde se almacenan los resultados de las pruebas -->
+                    <reportDirectory>${project.build.directory}/allure-report</reportDirectory> <!-- Directorio donde se genera el reporte HTML -->
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
+
+</project>

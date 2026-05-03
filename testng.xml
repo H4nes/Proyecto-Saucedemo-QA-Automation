@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<!-- Configuración de la suite de pruebas para TestNG -->
+<suite name="Suite de Pruebas Saucedemo">
+    <!-- Definición de un test dentro de la suite -->
+    <test name="Flujo de Compra y Login">
+        <!-- Lista de clases que contienen las pruebas a ejecutar -->
+        <classes>
+            <!-- Clase que contiene los métodos de prueba -->
+            <class name="Tests.PrimerTest"/>
+        </classes>
+    </test>
+</suite>
