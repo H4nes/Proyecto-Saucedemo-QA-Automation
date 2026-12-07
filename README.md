@@ -101,5 +101,4 @@ Para contribuir:
 ## Notas
 
 - Las pruebas están diseñadas para ejecutarse en un entorno de CI/CD.
-- Si encuentras problemas con el navegador, verifica la versión de Chrome y ChromeDriver.</content>
-<parameter name="filePath">E:\Recursos\Trabajo\ProyectoSauceDemo\README.md
+- Si encuentras problemas con el navegador, verifica la versión de Chrome y ChromeDriver.
