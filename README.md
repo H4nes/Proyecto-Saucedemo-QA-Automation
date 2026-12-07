@@ -33,7 +33,7 @@ ProyectoSauceDemo/
 
 ## Prerrequisitos
 
-- Java 11 o superior
+- Java 26
 - Maven 3.6 o superior
 - ChromeDriver (se descarga automáticamente con WebDriverManager)
 
